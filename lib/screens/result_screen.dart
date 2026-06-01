@@ -81,7 +81,7 @@ class ResultScreen extends StatelessWidget {
           Text("Todos los productos"),
 
 
-          Expanded(
+          Expanded( //Permite desplazarse hacia arriba y abajo cuando hay muchos productos
             child: ListView.builder(
               itemCount: products.length,
               itemBuilder: (context, index) {
